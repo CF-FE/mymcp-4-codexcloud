@@ -48,6 +48,13 @@ def check_repository(root: Path) -> tuple[list[str], dict[str, int]]:
                     if entry.name != "README.md":
                         report(entry, "条目不能是符号链接")
                     continue
+                if category == "plugin" and entry.name == ".agents":
+                    manifests = entry / "plugins"
+                    if manifests.is_symlink():
+                        report(manifests, "marketplace 目录不能是符号链接")
+                    else:
+                        check_document(manifests / "marketplace.json")
+                    continue
                 if not entry.is_dir():
                     continue
                 counts[category] += 1

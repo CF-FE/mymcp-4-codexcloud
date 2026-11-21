@@ -1,0 +1,20 @@
+{
+  "name": "cf-fe-hindsight-local",
+  "interface": {
+    "displayName": "CF-FE Hindsight"
+  },
+  "plugins": [
+    {
+      "name": "hindsight-memory",
+      "source": {
+        "source": "local",
+        "path": "./hindsight-memory"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

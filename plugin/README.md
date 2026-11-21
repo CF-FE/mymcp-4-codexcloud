@@ -18,4 +18,6 @@
 
 当前条目：[lody4dot](lody4dot/README.md)，组合 Lody 技能和云端运行工具，不额外建立 MCP 服务。其原生清单与本地 marketplace 由自包含构建提供；源码目录须先构建再注册。
 
+Mac Codex 项目记忆入口见 [Hindsight 插件及本地 marketplace](hindsight-memory/README.md)。
+
 返回 [仓库首页](../README.md)。

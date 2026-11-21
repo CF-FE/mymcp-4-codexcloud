@@ -46,6 +46,18 @@ class RepositoryChecksTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("mcp=1 skill=1 plugin=1", result.stdout)
 
+    def test_local_marketplace_manifest_is_checked_without_counting_a_plugin(self):
+        path = "plugin/.agents/plugins/marketplace.json"
+        manifest = self.write(path, '{"name":"local","plugins":[]}\n')
+        result = self.run_check()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("plugin=0", result.stdout)
+
+        manifest.unlink()
+        result = self.run_check()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(path, result.stderr)
+
     def test_missing_skill_entrypoint_fails_with_its_path(self):
         (self.root / "skill" / "incomplete").mkdir()
         result = self.run_check()

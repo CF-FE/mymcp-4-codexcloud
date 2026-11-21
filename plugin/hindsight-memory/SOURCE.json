@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "name": "hindsight-memory",
+  "version": "1.0.1",
+  "maintenance": "independent",
+  "source": {
+    "repository": "https://github.com/CF-FE/herdr-4-codexcloud",
+    "commit": "7d5a322b6859a657a0084d45da041daa5ec6e017",
+    "skill_version": "1.0.0",
+    "component_version": "1.0.1",
+    "files": [
+      {
+        "source_path": "skill/hindsight-memory/SKILL.md",
+        "package_path": "skills/hindsight-memory/SKILL.md",
+        "sha256": "d2aae91cddf1568c5e62a3ddb3005f63fd16376c85b97e2338aea12f013e18bd"
+      },
+      {
+        "source_path": "skill/hindsight-memory/SOURCE.json",
+        "package_path": "skills/hindsight-memory/SOURCE.json",
+        "sha256": "62dd414410be62f8beb3a5734c8dc882f2279382a06467a32f0ed981a9914267"
+      },
+      {
+        "source_path": "skill/hindsight-memory/LICENSE",
+        "package_path": "skills/hindsight-memory/LICENSE",
+        "sha256": "01fde0bedf83bdc185065d7af524a61690efe576a67f922eaff3a1280c17b63a"
+      }
+    ],
+    "copy_policy": "Byte-for-byte skill copy; no semantic changes."
+  },
+  "external_runtime": {
+    "target": "macOS Codex App and Codex CLI",
+    "client": "~/.config/hindsight/client.py",
+    "source_path": "mcp/hindsight-memory/mac_client.py",
+    "bundled": false,
+    "python": ">=3.9",
+    "launch": "scripts/launch.py uses os.execv with sys.executable and the deployed client path.",
+    "prerequisites": [
+      "The independently deployed Mac LAN client and its private configuration are present.",
+      "Existing SSH authentication, verified host key, network route and Hindsight service are available.",
+      "The active project has an explicitly confirmed project_id to bank_id binding."
+    ],
+    "ownership": "The MCP component owns SSH, configuration parsing and transport. Client fixes are deployed separately; the plugin does not copy that implementation.",
+    "source_repository": "https://github.com/CF-FE/herdr-4-codexcloud",
+    "source_commit": "742ab342355b32b70e2bac5ab8cc64290d56e23b"
+  },
+  "migration": {
+    "repository": "https://github.com/CF-FE/herdr-4-codexcloud",
+    "commit": "742ab342355b32b70e2bac5ab8cc64290d56e23b",
+    "original_directory": "plugin/hindsight-memory",
+    "original_files": {
+      ".codex-plugin/plugin.json": "55bafe9206a0d188f56c3cdc2ca87308f348f6bf44ba096a761fedaa3e576636",
+      ".mcp.json": "20fac1105b571f05684ed3e741e52689fe222df011b113fac1c8ba378c071797",
+      "README.md": "190ee669a54d316b3fd8909e0eefde5bd8652f047f1cb4adf3673ae8316d7208",
+      "SOURCE.json": "7affc353fcaad27afa5f23aefefbb8a312d660b17b6f300d16ced570d4b5c0b2",
+      "mcp.json": "88409a8271db172dba1f44db9f6eeac259e62181666634daab7a1785481cee01",
+      "plugin.json": "bdf39733906197409eaecc2e5f358ba9097bb0a52d9aaf5d6f82a25a26a56188",
+      "scripts/launch.py": "910352730efc00b8848bfb255012966e6caabc9ceea266ac74f5e1444023f2c5",
+      "skills/hindsight-memory/LICENSE": "01fde0bedf83bdc185065d7af524a61690efe576a67f922eaff3a1280c17b63a",
+      "skills/hindsight-memory/SKILL.md": "d2aae91cddf1568c5e62a3ddb3005f63fd16376c85b97e2338aea12f013e18bd",
+      "skills/hindsight-memory/SOURCE.json": "62dd414410be62f8beb3a5734c8dc882f2279382a06467a32f0ed981a9914267"
+    },
+    "changes": [
+      "Move the local marketplace and update its identifier.",
+      "Set both plugin manifests to version 1.0.1 and the new maintenance repository.",
+      "Update installation and verification instructions. Preserve the launcher, MCP configurations, packaged skill, and skill license byte-for-byte."
+    ]
+  }
+}
