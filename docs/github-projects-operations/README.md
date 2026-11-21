@@ -1,6 +1,8 @@
-# GitHub Projects 操作 skill
+# GitHub Projects 操作历史
 
-通用技能1.1.0的源码在[skill/github-projects-operations](../../skill/github-projects-operations/SKILL.md)。适用于已提供官方GitHub Projects MCP的ChatGPT、Lody或其他兼容宿主，查询与写入使用实际工具；不要求运行Lody CLI，不包含MCP服务器、凭证或新的组织岗位。
+GitHub Projects 看板入口与操作 Skill 自 2026-11-21 起退役。已有看板和回执保留为历史。新任务及后续跟进以 Multica 看板的现有任务或明确关联为准。[固定版源码](https://github.com/CF-FE/mymcp-4-codexcloud/tree/acc72b3d9ea0aea901276ec5382976dcf96ffa76/skill/github-projects-operations)。
+
+通用技能1.1.0的源码在[skill/github-projects-operations](https://github.com/CF-FE/mymcp-4-codexcloud/blob/acc72b3d9ea0aea901276ec5382976dcf96ffa76/skill/github-projects-operations/SKILL.md)。过去适用于已提供官方GitHub Projects MCP的ChatGPT、Lody或其他兼容宿主，查询与写入使用实际工具；不要求运行Lody CLI，不包含MCP服务器、凭证或新的组织岗位。
 
 - [完整方案](plan.md)：全员按范围读取、按对象收敛写入、skill分层、效率策略与接入步骤。
 - [双端合并验证](validation.md)：ChatGPT Work与Lody的20方法覆盖、异常、遗留资源及本地技能验收。
@@ -10,15 +12,15 @@
 
 1.1.0新增兼容的记录操作指引：正式看板作为统一工作入口，详情沿任务和有效回执展开；事件关联、迟到报告、跨对象部分成功、回填失败补写及可见性核对沿原入口处理。流程审计的职责和模板归[组织协作skill](../../skill/organization-collaboration/SKILL.md)，本技能只提供对应读取、登记与回读方法。新增源码不等于目标端已读取或项目已切换，验证范围仍单独记录。
 
-当前已取得固定`b37b3e9`的1.1.0[云端接入与实际登记回执](validation.md#后续接入与实际登记回执)：指定执行器与Dot文件接入、实际读取和离线校验通过，已有登记任务完成限定切换及关闭回读。已读取会话可在有效授权内继续使用；原生自动发现、其他端加载、全员写权限和真实异常恢复仍分别保留边界。
+当时取得固定`b37b3e9`的1.1.0[云端接入与实际登记回执](validation.md#后续接入与实际登记回执)：指定执行器与Dot文件接入、实际读取和离线校验通过，已有登记任务完成限定切换及关闭回读。原生自动发现、其他端加载、全员写权限和真实异常恢复仍分别保留边界。
 
-## 内容与使用
+## 历史操作范围
 
 技能入口只保留最短操作路径；查询参考、写入／对账参考、迭代参考按需读取。只有生成等长连续周期时才需要可选的Python脚本，普通MCP操作没有本地运行时依赖。脚本只生成JSON计划，不认证、不联网、不写GitHub。
 
 有准确任务引用和有效授权就复用；没有明确写入意图／范围时保持只读。正式切换后的接单、进度、交接和下一步判断先查指定Project及关联任务，聊天报告作为提报核对；未切换仍沿原入口。组织场景从现有任务取得决定者、当前写者和验收来源；已安装组织协作skill时复用其规则，独立安装本技能也不会产生断链或自动授予权限。
 
-## 分发与接入
+## 历史分发方式
 
 完整交付`skill/github-projects-operations/`，保留`SKILL.md`、`references/`及`scripts/`相对结构。独立ZIP为该目录的完整文件包，不等同于ChatGPT原生插件清单。首次核对内容摘要，目标宿主按自身支持的技能入口读取或安装，实际触发另取回执。
 

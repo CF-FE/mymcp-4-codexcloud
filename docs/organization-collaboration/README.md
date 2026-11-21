@@ -1,8 +1,10 @@
 # 组织协作 skill
 
-组织协议1.5.2的唯一源码为[skill/organization-collaboration](../../skill/organization-collaboration/SKILL.md)。它让各参与端按本次任务确定岗位、责任、汇报通道、派发和验收，包含粒度评估、依赖并行、进度表及岗位／角色更新流程。实现与[已接受的方案及流程图](../lody4dot/project-coordination.md)对应；实际状态统一记录于[任务队列](../../.codex/agent-state/todo.md#当前环境与下一步)。
+组织协议1.6.0的唯一源码为[skill/organization-collaboration](../../skill/organization-collaboration/SKILL.md)。它让各参与端按本次任务确定岗位、责任、汇报通道、派发和验收，包含粒度评估、依赖并行、进度表及岗位／角色更新流程。实现与[已接受的方案及流程图](../lody4dot/project-coordination.md)对应；实际状态统一记录于[任务队列](../../.codex/agent-state/todo.md#当前环境与下一步)。
 
 该skill全部为Markdown，不要求Python、Node、Lody身份、专业角色库或常驻服务。通用协议、当前关系、任务上下文分别维护；真实参与者和组织名单保留在已有私密正式记录中，不写进技能包。
+
+GitHub Projects 看板入口与操作 Skill 自 2026-11-21 起退役。已有看板和回执保留为历史。新任务及后续跟进以 Multica 看板的现有任务或明确关联为准。 [当前 Multica 协作入口](https://github.com/CF-FE/multica-4-dot/blob/main/skills/workspace-coordination/SKILL.md)。
 
 ## 读取与任务上下文
 

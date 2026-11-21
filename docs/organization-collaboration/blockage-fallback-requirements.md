@@ -1,5 +1,7 @@
 # 局部阻塞分流与兜底需求说明
 
+GitHub Projects 看板入口与操作 Skill 自 2026-11-21 起退役。已有看板和回执保留为历史。新任务及后续跟进以 Multica 看板的现有任务或明确关联为准。
+
 本页集中记录2026-10-31用户已确认的需求与方案取舍，供[Draft PR #10](https://github.com/CF-FE/mymcp-4-codexcloud/pull/10)的本地review与优化使用。运行规则仍以[阻塞分流主规则](../../skill/organization-collaboration/references/planning-and-progress.md#403等局部阻塞的独立会话分流)和[授权记录者适配](../../skill/organization-collaboration/references/authorized-recording.md#服务故障时的最终代办)为准。
 
 ## 背景与目标
@@ -24,7 +26,7 @@
 | 通用职责与专属绑定分层 | 通用skill只写职责称呼；本用户的Lody／云端Dot绑定留在CF-FE文档，不成为其他用户默认。 |
 | 兜底负责结果，执行按范围分配 | Dot承担已冒泡阻塞的闭环责任，优先亲自用现有获准连接完成短操作；有效委派内可安排已有合适参与者，不以转交退出责任。日常写入仍按原分工，避免集中成串行瓶颈。 |
 | 就绪项先行，三个结果分开 | 原服务排障不成为已获准单项代办的额外前置；代办回读、原服务恢复、写入交还分别记证。缺项／UNKNOWN只阻断相关动作，原入口未恢复不抹掉已完成结果，也不自动交还写权。 |
-| 工具步骤沿原入口 | 具体读写引用[Projects操作skill](../../skill/github-projects-operations/SKILL.md)，故障定位使用目标端已有获准诊断入口；协作规范不另维护API操作副本。 |
+| 工具步骤沿原入口 | 具体读写引用[Projects操作skill](https://github.com/CF-FE/mymcp-4-codexcloud/blob/acc72b3d9ea0aea901276ec5382976dcf96ffa76/skill/github-projects-operations/SKILL.md)，故障定位使用目标端已有获准诊断入口；协作规范不另维护API操作副本。 |
 
 非目标：新增skill、岗位、队列或自动调度器；硬编码通用用户名；扩大权限或绕过拒绝；保证所有403都能解除；迁移在途任务、重装旧包，或操作真实业务来凑验收。8e84779的需求补全仅涉及文档；本次review另对既有规则作兼容澄清，保留未发布候选1.5.1／0.9.2，以最终提交和摘要区别候选修订，不改已部署版本或在途绑定。
 

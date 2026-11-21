@@ -30,7 +30,7 @@ python3 plugin/lody4dot/scripts/build.py \
 
 核两包收据、ZIP CRC、成员集合、逐文件SHA与固定源码一致。组织独立包10份Markdown＋收据，组合包61个内容文件＋收据；新增auditor和追溯参考必须在组织独立包及组合包出现，原路径保护继续生效。跨宿主ZIP摘要不同不单独判损坏，优先核成员内容、收据和CRC。
 
-Projects技能完整目录`skill/github-projects-operations/`独立交付，含入口、3份参考及1个日期脚本共5文件，不在组合包内。用固定Git文件清单复制到新的持久可读目录，逐字节／SHA比对并保持相对结构；不要复制缓存。无需安装Lody CLI、认证或启动daemon来验证这两项组织／记录技能。
+GitHub Projects 看板入口与操作 Skill 自 2026-11-21 起退役。已有看板和回执保留为历史。新任务及后续跟进以 Multica 看板的现有任务或明确关联为准。 [固定历史源码](https://github.com/CF-FE/mymcp-4-codexcloud/tree/acc72b3d9ea0aea901276ec5382976dcf96ffa76/skill/github-projects-operations)。
 
 ## 3. 按岗位实际读取
 

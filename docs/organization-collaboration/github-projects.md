@@ -1,5 +1,7 @@
 # CF-FE 任务记录与授权记录者
 
+GitHub Projects 看板入口与操作 Skill 自 2026-11-21 起退役。已有看板和回执保留为历史。新任务及后续跟进以 Multica 看板的现有任务或明确关联为准。 [现行协作入口](https://github.com/CF-FE/multica-4-dot/blob/main/skills/workspace-coordination/SKILL.md)。
+
 本页是本组织的 GitHub 适配与接入记录，承接[组织协作方案](../lody4dot/project-coordination.md)和[通用记录规则](../../skill/organization-collaboration/references/context-and-reporting.md#授权记录与正式状态)。公子已确定全局采用 CF-FE Projects；本机及后续ChatGPT Work／Lody连接的证据分别记录。正式入口与迁移按项目确认；看板创建、任务登记、负责人接入和队列切换分别记录，不能把其中一项通过当作全面切换。
 
 ## 最新接入与职责方向
@@ -10,7 +12,7 @@
 
 此前“Dot当前没有直接连接、查询须经记录者”的事实范围已发生变化，不再作为本组织默认查询路线。已有有效读取范围的参与者可直接查询；委托查询保留为可选协作方式。安装与端侧测试不自动任命所有人为写者，正式写入继续依据有效任务的决定与当前写者执行。
 
-[完整操作与协作方案](../github-projects-operations/plan.md)细化按对象单写、共享结构维护和可选的追加事实评论；[通用操作skill](../../skill/github-projects-operations/SKILL.md)独立提供方法。本轮没有调整账号权限、实际写者或正式队列，组织协议1.2.1也未被同版本改写。下文较早的接入记录保留当时范围；其“未验”不覆盖本节已取得的新证据。
+[完整操作与协作方案](../github-projects-operations/plan.md)细化按对象单写、共享结构维护和可选的追加事实评论；[通用操作skill](https://github.com/CF-FE/mymcp-4-codexcloud/blob/acc72b3d9ea0aea901276ec5382976dcf96ffa76/skill/github-projects-operations/SKILL.md)独立提供方法。本轮没有调整账号权限、实际写者或正式队列，组织协议1.2.1也未被同版本改写。下文较早的接入记录保留当时范围；其“未验”不覆盖本节已取得的新证据。
 
 ## 2026-10-31：Lody MCP中的GitHub Projects服务不可用时的兜底
 
@@ -20,7 +22,7 @@
 
 代办结果、原服务修复和写入职责交还分别记证。已完成回读的变更可以反馈并供相关主线继续；原入口仍故障时，保留本次范围的明确写者及交还待办，接收方有可用获准入口并确认接续才交还。其他对象和已获准无依赖工作继续；只将真正缺授权或必须由公子／平台处理的具体例外集中提出，不重复已有有效审批。
 
-这是本用户本次有效任务上下文中的兜底适配，不是所有用户或Lody工作区的默认绑定；任职变化沿任务包更新。通用技能仅使用职责称呼，业务决定和最终验收仍归原责任人；具体读写沿[原Projects操作skill](../../skill/github-projects-operations/SKILL.md)，连接诊断沿目标端已有获准入口（涉及Lody时读[故障指引](../../skill/lody4dot/references/troubleshooting.md)），不重复维护工具步骤。本轮只固化规范及离线场景，未操作真实业务会话或看板，旧接入、在途任务和安装保持原范围。
+这是本用户本次有效任务上下文中的兜底适配，不是所有用户或Lody工作区的默认绑定；任职变化沿任务包更新。通用技能仅使用职责称呼，业务决定和最终验收仍归原责任人；具体读写沿[原Projects操作skill](https://github.com/CF-FE/mymcp-4-codexcloud/blob/acc72b3d9ea0aea901276ec5382976dcf96ffa76/skill/github-projects-operations/SKILL.md)，连接诊断沿目标端已有获准入口（涉及Lody时读[故障指引](../../skill/lody4dot/references/troubleshooting.md)），不重复维护工具步骤。本轮只固化规范及离线场景，未操作真实业务会话或看板，旧接入、在途任务和安装保持原范围。
 
 ## 2026-10-28：看板统一入口与追溯增量
 
