@@ -1,6 +1,6 @@
 {
   "name": "hindsight-memory",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Use the existing Hindsight deployment for source-backed shared project memory.",
   "author": {
     "name": "CF-FE"

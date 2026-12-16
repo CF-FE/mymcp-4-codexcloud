@@ -1,6 +1,6 @@
-# Hindsight 项目记忆插件 · 1.0.1
+# Hindsight 项目记忆插件 · 1.0.2
 
-面向 Mac Codex App 与 Codex CLI。插件包含 Hindsight Skill 1.0.0 和 stdio 启动器。Skill、许可证、MCP 配置和启动器沿用原发布内容。固定来源和原文件 SHA-256 见 [SOURCE.json](SOURCE.json)。
+面向 Mac Codex App 与 Codex CLI。插件包含 Hindsight Skill 1.0.1 和 stdio 启动器。Skill 补充写入去重、关联影响检查及定向重算验收。许可证、MCP 配置和启动器未变。导入基线见 [SOURCE.json](SOURCE.json)，当前 Skill 摘要见[适配记录](skills/hindsight-memory/SOURCE.json)。
 
 ## 运行前提
 

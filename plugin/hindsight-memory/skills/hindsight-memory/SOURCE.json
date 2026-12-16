@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "version": "1.0.0",
-  "adaptation_revision": 2,
+  "version": "1.0.1",
+  "adaptation_revision": 3,
   "maintenance": "independent",
   "upstream": {
     "repository": "https://github.com/vectorize-io/hindsight",
@@ -12,6 +12,6 @@
     "license_path": "LICENSE",
     "license_sha256": "01fde0bedf83bdc185065d7af524a61690efe576a67f922eaff3a1280c17b63a"
   },
-  "adapted_sha256": "d2aae91cddf1568c5e62a3ddb3005f63fd16376c85b97e2338aea12f013e18bd",
-  "adaptation": "Explicit registered project banks, source-bearing experience, native async confirmation, single VPS retry ownership, authorized API fallback, and nonblocking original-task recovery; no collection hooks."
+  "adapted_sha256": "c5b7e831d5bf7fda3b0b73fb832e33f10e7b646f0237adae26598e99c7e226b8",
+  "adaptation": "Explicit registered project banks, source-bearing experience, native async confirmation, single VPS retry ownership, authorized API fallback, and nonblocking original-task recovery; no collection hooks. Preserve context and evidence during targeted observation consolidation."
 }

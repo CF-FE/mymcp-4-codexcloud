@@ -2,7 +2,7 @@
 name: hindsight-memory
 description: Project-shared memory through Hindsight. Use when taking over or resuming work, when prior decisions or experience can resolve a concrete context gap, and when contributing durable project experience with a source. Keep the confirmed project bank, task evidence and native completion state explicit.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Hindsight project memory
@@ -74,6 +74,25 @@ it before the first submission and reuse that UUID, bank, document, text and
 metadata unchanged. This path uses native Hindsight async replay. Never reuse an
 operation UUID for new content. Native MCP retain without this extension generates
 its ID at the server; losing that ACK does not make a new UUID safe to submit.
+
+## Preserve meaning during extraction and consolidation
+
+Keep each outcome with its scope, evidence, limits and exceptions. Put incidental
+dates, places and participants in metadata when supported. Keep them in the fact
+when they determine authority, ordering, validity or reproducibility. Check the
+source event before retaining a correction or delta. Reuse its document ID only
+with the intended native update mode. Never infer duplicate input from repeated
+observation text.
+
+For authorized cleanup, trace observations to raw fact IDs and original documents.
+Preserve distinct evidence. Prefer native consolidation controls scoped to the
+selected bank. Snapshot the effective rules, raw facts, links and every affected
+observation first. A targeted reset may remove other conclusions sharing the
+same sources. Start with the smallest affected set and wait for consolidation.
+Compare source coverage, substantive claims, exceptions and recall before expanding.
+If evidence is missing or meaning changed, stop and reconcile against the snapshot.
+Restoring settings alone cannot restore prior observations. Do not reprocess
+documents or clear the bank to deduplicate observations.
 
 ## Completion and weak connections
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "name": "hindsight-memory",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "maintenance": "independent",
   "source": {
     "repository": "https://github.com/CF-FE/herdr-4-codexcloud",
